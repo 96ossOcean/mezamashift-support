@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>メザマシフト サポート</title>
+<meta name="description" content="シフト勤務向け目覚ましアプリ「メザマシフト」のサポート・使い方・よくある質問・お問い合わせ。">
+<style>
+  :root{
+    --bg:#0B1020; --surface:#151B2E; --surface-hi:#1E2740; --border:#2A3350;
+    --text:#E6EAF2; --muted:#8A93A8; --faint:#5A6580; --primary:#5B8DEF;
+    --legend:#C7CEDB; --amber:#F5B14C; --indigo:#818CF8;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:-apple-system,'Segoe UI','Hiragino Kaku Gothic ProN','Yu Gothic','Yu Gothic UI',Meiryo,sans-serif;
+    background:linear-gradient(180deg,#0C1226 0%,#080C18 60%,#05070E 100%);
+    color:var(--text);-webkit-font-smoothing:antialiased;line-height:1.75;
+    min-height:100vh;padding:0 20px 80px;
+  }
+  .wrap{max-width:720px;margin:0 auto}
+  header{padding:56px 0 32px;text-align:center}
+  .app-name{font-size:30px;font-weight:800;letter-spacing:.5px}
+  .tagline{color:var(--muted);font-size:15px;margin-top:10px}
+  .kicker{display:inline-block;margin-top:18px;font-size:12px;font-weight:600;color:#9DB6F0;
+    background:color-mix(in srgb,var(--primary) 12%,transparent);
+    border:1px solid color-mix(in srgb,var(--primary) 32%,transparent);
+    border-radius:999px;padding:4px 14px}
+  section{background:var(--surface);border:1px solid var(--border);border-radius:16px;
+    padding:24px 22px;margin-top:20px}
+  h2{font-size:18px;font-weight:700;margin-bottom:14px;display:flex;align-items:center;gap:9px}
+  h2 .dot{width:8px;height:8px;border-radius:2px;background:var(--primary);display:inline-block}
+  p{color:var(--legend);font-size:15px}
+  p + p{margin-top:10px}
+  ol.steps{list-style:none;counter-reset:s;display:flex;flex-direction:column;gap:12px;margin-top:4px}
+  ol.steps li{counter-increment:s;position:relative;padding-left:42px;color:var(--legend);font-size:15px}
+  ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;
+    width:28px;height:28px;border-radius:50%;background:var(--surface-hi);
+    color:#9DB6F0;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center}
+  .faq{border-top:1px solid var(--border);padding-top:18px;margin-top:18px}
+  .faq:first-of-type{border-top:none;padding-top:0;margin-top:0}
+  .q{font-weight:600;font-size:15.5px;color:var(--text);margin-bottom:8px}
+  .q::before{content:"Q ";color:var(--primary);font-weight:800}
+  .a{color:var(--muted);font-size:14.5px}
+  .a strong{color:var(--legend);font-weight:600}
+  a{color:var(--primary);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .contact-mail{font-size:20px;font-weight:700;margin-top:6px;display:inline-block}
+  .muted-note{color:var(--faint);font-size:13px;margin-top:8px}
+  footer{text-align:center;color:var(--faint);font-size:13px;margin-top:36px;line-height:2}
+  footer a{color:var(--muted)}
+  ul.plain{list-style:none;margin-top:8px;display:flex;flex-direction:column;gap:7px}
+  ul.plain li{color:var(--muted);font-size:14.5px;padding-left:18px;position:relative}
+  ul.plain li::before{content:"・";position:absolute;left:0;color:var(--faint)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="app-name">メザマシフト</div>
+    <div class="tagline">シフト勤務のための目覚ましアプリ</div>
+    <div class="kicker">サポート</div>
+  </header>
+
+  <section>
+    <h2><span class="dot"></span>メザマシフトとは</h2>
+    <p>夜勤・早番・遅番・交代制など、日によって起きる時間が変わる方のための目覚ましアプリです。カレンダーにその日のシフトを塗るだけで、シフトごとに決めた起床時刻へ自動でアラームがセットされます。毎晩アラームをかけ直す必要はありません。</p>
+  </section>
+
+  <section>
+    <h2><span class="dot"></span>使い方</h2>
+    <ol class="steps">
+      <li>最初に、自分の働いているシフト（二交代・三交代・介護・工場など）を選ぶか、「自分で作る」で登録します。</li>
+      <li>「今日はどのシフト？」で今日の勤務を選び、シフトごとの起床時刻を決めます。</li>
+      <li>カレンダーが自動で塗られ、その日の起床時刻にアラームが鳴ります。</li>
+      <li>予定が変わったら「編集」でカレンダーを塗り替え、1日だけの変更は日付をタップして調整できます。</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2><span class="dot"></span>よくある質問</h2>
+
+    <div class="faq">
+      <div class="q">アラームが鳴りません／音が出ません</div>
+      <div class="a">次をご確認ください。<br>
+        ・<strong>通知が許可されているか</strong>（設定 › メザマシフト › 通知）。<br>
+        ・iPhone 本体の<strong>マナースイッチ（消音）がオフ</strong>か。消音中は、アプリを開いていない間はアラーム音が鳴りません（バイブと画面表示は動作します）。<br>
+        ・端末の<strong>音量</strong>が十分に上がっているか。<br>
+        ・アプリが<strong>最新バージョン</strong>か。
+      </div>
+    </div>
+
+    <div class="faq">
+      <div class="q">ロック中に長い時間鳴りません</div>
+      <div class="a">iPhone では、アプリを開いていないとき（ロック中）は通知としてアラームを鳴らすため、最長で約10分までとなります。アプリを開いているときは、止めるまで鳴り続けます。</div>
+    </div>
+
+    <div class="faq">
+      <div class="q">カレンダーのシフトがずれています</div>
+      <div class="a">「今日はどのシフト？」で選んだ位置と実際の勤務がずれている可能性があります。<strong>設定 › シフトの設定</strong> からパターンを選び直し、今日のシフトを正しく指定すると、以降が正しい順で塗り直されます。</div>
+    </div>
+
+    <div class="faq">
+      <div class="q">1日だけ起床時刻やシフトを変えたい</div>
+      <div class="a">ホームのカレンダーで、変えたい日をタップすると、その日だけ時刻やシフトを変更できます（「個別変更」として一覧に表示されます）。</div>
+    </div>
+
+    <div class="faq">
+      <div class="q">自分だけのシフトを作りたい</div>
+      <div class="a"><strong>設定 › シフトの設定 › 自分で作る</strong> から、名前・色・起床時刻を決めて登録できます。いくつでも追加できます。</div>
+    </div>
+
+    <div class="faq">
+      <div class="q">データはどこに保存されますか？機種変更で引き継げますか？</div>
+      <div class="a">シフトや設定はすべて<strong>お使いの端末内にのみ</strong>保存されます。サーバーには送信されないため、アンインストールや機種変更ではデータは引き継がれません。あらかじめご了承ください。</div>
+    </div>
+
+    <div class="faq">
+      <div class="q">料金や広告はありますか？</div>
+      <div class="a">アプリ内課金・広告・アカウント登録は一切ありません。無料でご利用いただけます。</div>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="dot"></span>プライバシー</h2>
+    <p>本アプリは個人情報を収集せず、アクセス解析や広告も使用しません。保存されるデータはすべて端末内にとどまります。</p>
+    <ul class="plain">
+      <li>氏名・メールアドレス・位置情報などを収集しません</li>
+      <li>利用状況の追跡・行動データの収集を行いません</li>
+      <li>マイク・カメラ・位置情報にアクセスしません</li>
+    </ul>
+    <p style="margin-top:14px"><a href="privacy.html">プライバシーポリシーを読む →</a></p>
+  </section>
+
+  <section>
+    <h2><span class="dot"></span>お問い合わせ</h2>
+    <p>ご質問・ご要望・不具合のご報告は、以下のメールアドレスまでお気軽にご連絡ください。</p>
+    <a class="contact-mail" href="mailto:zerococacola725@gmail.com">zerococacola725@gmail.com</a>
+    <div class="muted-note">お問い合わせの際は、ご利用の機種・iOS のバージョン・症状をお書き添えいただけると、より早く対応できます。</div>
+  </section>
+
+  <footer>
+    メザマシフト バージョン 1.0<br>
+    <a href="privacy.html">プライバシーポリシー</a>
+  </footer>
+
+</div>
+</body>
+</html>
